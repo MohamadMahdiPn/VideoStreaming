@@ -1,0 +1,12 @@
+﻿@page
+@model VideoStreaming.WebClient.Pages.Players.SimplePlayerModel
+@{
+}
+<b>this is mamad's First Stream VideoApp</b>
+<div class="container mt-4">
+    <h3>پخش ویدئو</h3>
+    <video id="player" width="720" controls preload="metadata">
+        <source src="https://localhost:7182/api/video/stream" type="video/mp4" />
+        مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+    </video>
+</div>

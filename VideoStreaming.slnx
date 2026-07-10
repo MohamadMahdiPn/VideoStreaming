@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VideoStreaming.Api/VideoStreaming.Api.csproj" Id="14ce49f9-7a7b-4f90-8e03-6ced425c5e18" />
+  <Project Path="VideoStreaming.WebClient/VideoStreaming.WebClient.csproj" Id="854ba044-f25d-4ad5-a2fd-cc37079d105f" />
+</Solution>
